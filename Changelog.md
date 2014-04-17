@@ -1,3 +1,9 @@
+###[v0.1.4](https://github.com/kami-/hull3/releases/tag/v0.1.4)
+* *[Feature [#7](https://github.com/kami-/hull3/issues/7)]* - Added mission load screen and hull logo
+* *[Feature [#8](https://github.com/kami-/hull3/issues/8)]* - Added debug console for admins
+
+---
+
 ###[v0.1.3](https://github.com/kami-/hull3/releases/tag/v0.1.3)
 * *[Feature]* - AAF gear and units
 
