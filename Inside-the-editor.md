@@ -1,8 +1,24 @@
-Hull comes by defualt with the standard BI factions added into the SQM.
-Every faction is following the same ORBAT, 4 squads, Alpha, Bravo, Charlie and Delta. Every single squad can be broken down into 3 fire teams. Every single group / fireteam are defined in hull. This is not done on a file level, whereas you would be forced to update a file to add the new group, they are instead defined through a function call. For an example of how the group is defined, here is how the CO is defined
+### Faction templates
+
+Hull comes by defualt with the standard BI factions added into the mission SQM file.
+Every faction is following the same ORBAT, 4 squads, Alpha, Bravo, Charlie and Delta.
+Every single squad can be broken down into 3 fire teams and a squad leader and his medic.
+To use a faction, simply remove the factions you dont wish to use.
+
+
+### Unit init
+
+The following is the init line of the CO unit.
 
 `[this, ["CO"], ["CO", "ColorYellow"]] call hull_unit_fnc_init;`
 
+![How it looks ingame](http://i.imgur.com/SXNk7Uc.jpg)
+
+It will assign the gear template "CO" and create a yellow map marker with the markertext "CO", the marker will follow the unit.
+
+`[this, ["AR"]] call hull_unit_fnc_init;`
+
+A second example of how the template looks for unit that doesnt have a map marker.
+
+The  hull_unit_fnc_init works in the following way;
 First argument (this) can not be changed, since it refers to the unit, second argument is "CO" which refers to the gear class that should be assigned to the unit. The third argument is markertext for the map marker which will be displayed on the units position. Fourth and the last argument is ColorYellow, this defines which color the mapmarker will have. For more information about colors, [BI wiki](https://community.bistudio.com/wiki/setMarkerColor)
-
-
