@@ -46,3 +46,24 @@ class Hull {
     ...
 };
 ```
+
+### Overwrite gear template of default faction with custom loadout
+
+Lets say you want to give a faction a geartemplate that you have made yourself.
+
+* Open file `hull\hull.h`
+* Find field `factions[]` in the `Hull >> Gear` class hierarchy.
+* Add your template to the `Hull >> Gear` by including your class
+
+```c++
+class Hull {
+    ...
+    class Gear {
+        #include "YourCustomM16A2.h"
+        factions[] = {
+            {"BLU_F", "YourCustomM16A2"}
+        };
+    };
+    ...
+};
+```
