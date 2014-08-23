@@ -40,7 +40,7 @@ class Hull {
     class Gear {
         ...
         factions[] = {
-            {BLU_F", "MX"}
+            {"BLU_F", "MX"}
         };
     };
     ...
