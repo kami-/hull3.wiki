@@ -45,5 +45,5 @@ None
 ### Modules
 
 Hull doesnt requir any modules to be placed down in order to work, they are all added / activated by the addon itself.
-In order to disable group markers, place down the "disable group markers" module. DO NOT REMOVE THE MAP MARKER ARGUMENT FROM hull_unit_fnc_init AS THAT WILL BREAK THE ORBAT.
+In order to disable group markers, place down the "disable group markers" module. **Do not remove the map marker argument from the hull_unit_fnc_init as this will break the orbat.**
 In order to disable the fire team markers, place down the "disable fire team markers" module.
