@@ -42,5 +42,3 @@ None
 
 
 
-The  hull_unit_fnc_init works in the following way;
-First argument (this) can not be changed, since it refers to the unit, second argument is "CO" which refers to the gear class that should be assigned to the unit. The third argument is markertext for the map marker which will be displayed on the units position. Fourth and the last argument is ColorYellow, this defines which color the mapmarker will have. For more information about colors,
