@@ -1,3 +1,17 @@
+###[v0.2.0](https://github.com/kami-/hull3/releases/tag/v0.2.0)
+* *[Enhancement]* - Addonized
+* *[Enhancement]* - Safety Timer now counts upwards and can only be disabled by host
+* *[Enhancement]* - HC slot added
+* *[Enhancement]* - ORBAT now contains Hull version
+* *[Enhancement]* - Default weather is now random
+* *[Enhancement]* - Proper JIP handling
+* *[Enhancement]* - ORBAT now contains all units with their classes
+* *[Feature]* - Editor modules to disable fire team and group markers
+* *[Feature]* - Vehicle and ammobox gear teamplates and assignment
+* *[Feature]* - Userconfig logging configuration
+
+---
+
 ###[v0.1.4](https://github.com/kami-/hull3/releases/tag/v0.1.4)
 * *[Feature [#7](https://github.com/kami-/hull3/issues/7)]* - Added mission load screen and hull logo
 * *[Feature [#8](https://github.com/kami-/hull3/issues/8)]* - Added debug console for admins
