@@ -1,7 +1,6 @@
 ###[v0.2.0](https://github.com/kami-/hull3/releases/tag/v0.2.0)
 * *[Enhancement]* - Addonized
 * *[Enhancement]* - Safety Timer now counts upwards and can only be disabled by host
-* *[Enhancement]* - HC slot added
 * *[Enhancement]* - ORBAT now contains Hull version
 * *[Enhancement]* - Default weather is now random
 * *[Enhancement]* - Proper JIP handling
