@@ -1,9 +1,9 @@
 ### Faction templates
 
-Hull comes by defualt with the standard BI factions added into the mission SQM file.
+Hull comes by default with the standard BI factions added into the mission SQM file.
 Every faction is following the same ORBAT, 4 squads, Alpha, Bravo, Charlie and Delta.
 Every single squad can be broken down into 3 fire teams and a squad leader and his medic.
-To use a faction, simply remove the factions you dont wish to use.
+To use a faction, simply remove the factions you don't wish to use.
 
 
 ### Unit init
@@ -18,11 +18,11 @@ It will assign the gear template "CO" and create a yellow map marker with the ma
 
 `[this, ["AR"]] call hull_unit_fnc_init;`
 
-A second example of how the template looks for unit that doesnt have a map marker.
+A second example of how the template looks for unit that doesn't have a map marker.
 
 `[this, ["Car"", "MX"]] call hull_unit_fnc_init;`
 
-This also applies for vehicles, where instead of AR or CO, you tell hull what type of vehicle it is (Car, Armored and Truck are defualts). Arguments for vehicles are currently a subject to change. Adding gear to vehicles are currently not in hull3.
+This also applies for vehicles, where instead of AR or CO, you tell hull what type of vehicle it is (Car, Armored and Truck are defaults). Arguments for vehicles are currently a subject to change. Adding gear to vehicles are currently not in hull3.
 
 
 
@@ -44,6 +44,6 @@ None
 
 ### Modules
 
-Hull doesnt requir any modules to be placed down in order to work, they are all added / activated by the addon itself.
-In order to disable group markers, place down the "disable group markers" module. **Do not remove the map marker argument from the hull_unit_fnc_init as this will break the orbat.**
+Hull doesn't require any modules to be placed down in order to work, they are all added / activated by the addon itself.
+In order to disable group markers, place down the "disable group markers" module. **Do not remove the map marker argument from the hull_unit_fnc_init as this will break the ORBAT.**
 In order to disable the fire team markers, place down the "disable fire team markers" module.
