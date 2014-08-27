@@ -1,3 +1,9 @@
+###[v0.2.1](https://github.com/kami-/hull3/releases/tag/v0.2.1)
+* *[Fix]* - Fixed goggles not being assigned for players with profile goggles
+* *[Fix]* - Uniforms are force added
+
+---
+
 ###[v0.2.0](https://github.com/kami-/hull3/releases/tag/v0.2.0)
 * *[Enhancement]* - Addonized
 * *[Enhancement]* - Safety Timer now counts upwards and can only be disabled by host
