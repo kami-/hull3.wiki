@@ -20,7 +20,7 @@ It will assign the gear template "CO" and create a yellow map marker with the ma
 
 A second example of how the template looks for unit that doesn't have a map marker.
 
-`[this, ["Car"", "MX"]] call hull_unit_fnc_init;`
+`[this, ["Car", "MX"]] call hull_unit_fnc_init;`
 
 This also applies for vehicles, where instead of AR or CO, you tell hull what type of vehicle it is (Car, Armored and Truck are defaults). Arguments for vehicles are currently a subject to change. Adding gear to vehicles are currently not in hull3.
 
