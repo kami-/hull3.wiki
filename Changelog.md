@@ -1,3 +1,10 @@
+###[v0.2.2](https://github.com/kami-/hull3/releases/tag/v0.2.2)
+* *[Enhancement]* - Added player respawn event
+* *[Enhancement]* - Updated and added new gear templates
+* *[Fix]* - Fix for double initialization of mission
+
+---
+
 ###[v0.2.1](https://github.com/kami-/hull3/releases/tag/v0.2.1)
 * *[Fix]* - Fixed goggles not being assigned for players with profile goggles
 * *[Fix]* - Uniforms are force added
