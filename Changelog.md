@@ -1,3 +1,9 @@
+###[v0.2.3](https://github.com/kami-/hull3/releases/tag/v0.2.3)
+* *[Fix]* - Fixed new gear templates not working properly
+* *[Fix [#16](https://github.com/kami-/hull3/issues/16)]* - Fixed AK smoke grenades
+
+---
+
 ###[v0.2.2](https://github.com/kami-/hull3/releases/tag/v0.2.2)
 * *[Enhancement]* - Added player respawn event
 * *[Enhancement]* - Updated and added new gear templates
