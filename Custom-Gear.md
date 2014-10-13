@@ -1,6 +1,6 @@
 ### Modifying a default gear template
 
-For mission-specific purposes you may want to change the default gear for the sake of mission context (no radios/less ammo/different weapons etc). To do this you'll need to manually include a local copy of your custom gear file in your mission. The default load outs are available here: [Default Gear](https://github.com/kami-/hull3/tree/master/hull3/gear). Chose the load out file you wish to modify from here and place it in your `hull\` folder.
+For mission-specific purposes you may want to change the default gear for the sake of mission context (no radios/less ammo/different weapons etc). To do this you'll need to manually include a local copy of your custom gear file in your mission. The default load outs are available here: [Default Gear](https://github.com/kami-/hull3/tree/master/hull3/gear). Chose the load out file you wish to modify from here and place it in your `hull3\` folder.
 
 Open the file in your preferred text editor. All the gear is inherited on a class based system. This works as follows:
 ```c++
@@ -24,7 +24,7 @@ Because ```primaryAttachments[] = {"acc_flashlight"};``` is defined in the base 
 
 ### Overwrite gear template of default faction with custom gear template
 
-Lets say you want to overwrite the default gear template of faction `BLU_F` from `MX` to a custom template you've created called `delta_force`. The template should be in the `hull\` folder and the file should be called `delta_force.h`. The class should be named `delta_force` and should have the base gear classes `Rifleman` and `Vehicle` defined, it should look like this:
+Lets say you want to overwrite the default gear template of faction `BLU_F` from `MX` to a custom template you've created called `delta_force`. The template should be in the `hull3\` folder and the file should be called `delta_force.h`. The class should be named `delta_force` and should have the base gear classes `Rifleman` and `Vehicle` defined, it should look like this:
 
 ```c++
 class delta_force {
@@ -39,13 +39,13 @@ class delta_force {
 };
 ```
 
-* Open file `hull\hull.h`
+* Open file `hull3\hull.h`
 * Include the gear template file with `#include "delta_force.h"` in the `Hull >> Gear` class.
 * Find field `factions[]` in the `Hull >> Gear` class hierarchy.
 * Append a new line in this format `{"<faction name>", "<gear template>"}`, in our case `{"BLU_F", "delta_force"}`. It should look like this:
 
 ```c++
-class Hull {
+class Hull3 {
     ...
     class Gear {
         #include "delta_force.h"
