@@ -23,3 +23,24 @@ class Hull3 {
     ...
 };
 ```
+### Overwrite gear template of default faction
+
+The default faction mapping can be found at [factions.h](https://github.com/kami-/hull3/blob/master/hull3/gear/factions.h).
+
+Lets say you want to overwrite the default gear template of faction `BLU_F` from `MX` to `M4`.
+
+* Open file `hull3\hull3.h`
+* Find field `factions[]` in the `Hull3 >> Gear` class hierarchy.
+* Append a new line in this format `{"<faction name>", "<gear template>"}`, in our case `{"BLU_F", "M4"}`. It should look like this:
+
+```c++
+class Hull3 {
+    ...
+    class Gear {
+        ...
+        factions[] = {
+            {"BLU_F", "M4"}
+        };
+    };
+};
+```
