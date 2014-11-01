@@ -1,3 +1,8 @@
+###[v0.2.4](https://github.com/kami-/hull3/releases/tag/v0.2.4)
+* *[Fix [#18](https://github.com/kami-/hull3/issues/18)]* - Fixed Default Mk20 Gear Loadout having RPGs
+
+---
+
 ###[v0.2.3](https://github.com/kami-/hull3/releases/tag/v0.2.3)
 * *[Fix]* - Fixed new gear templates not working properly
 * *[Fix [#16](https://github.com/kami-/hull3/issues/16)]* - Fixed AK smoke grenades
