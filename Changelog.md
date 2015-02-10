@@ -1,3 +1,10 @@
+###[v0.3.0](https://github.com/kami-/hull3/releases/tag/v0.3.0)
+* *[Enhancement]* - Confirmation for weapon safety disabling
+* *[Feature]* - Run code on Hull [events](https://github.com/kami-/hull3/wiki/Events)
+* *[Enhancement]* - Saner implementation of BI Garbage Collector with corpse, wreck and group removal.
+
+---
+
 ###[v0.2.4](https://github.com/kami-/hull3/releases/tag/v0.2.4)
 * *[Fix [#18](https://github.com/kami-/hull3/issues/18)]* - Fixed Default Mk20 Gear Loadout having RPGs
 
