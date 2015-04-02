@@ -1,3 +1,9 @@
+###[v0.3.1](https://github.com/kami-/hull3/releases/tag/v0.3.1)
+* *[Enhancement]* - No confirmation and countdown for safety timer in SP.
+* *[Fix]* - Playable units are ignored by GC.
+
+---
+
 ###[v0.3.0](https://github.com/kami-/hull3/releases/tag/v0.3.0)
 * *[Enhancement]* - Confirmation for weapon safety disabling
 * *[Feature]* - Run code on Hull [events](https://github.com/kami-/hull3/wiki/Events)
