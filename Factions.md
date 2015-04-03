@@ -4,7 +4,7 @@ To add/edit a faction you have to add/edit the `Factions` class hierarchy in fil
 
 ### Add new faction
 
-Lets say you want to add a new faction named `HU` with gear template `AK63D`, uniform template `HU` and want your units to be able to speak Hungarian (language id `hu`) with 100% chance and English (language id `en`) with a 75% chance.
+Lets say you want to add a new faction named `HU` with gear template `AK63D`, uniform template `HU` and want your units to be able to speak Hungarian (language id `hu`) with 100% chance and English (language id `en`) with a 75% chance. Both gear and unit templates and languages need to exist!
 
 * Open file `hull3\factions.h`.
 * Add a new class named exactly like your faction, here `HU`.
