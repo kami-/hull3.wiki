@@ -1,6 +1,6 @@
-A unit is initialized with an array of config entries. An entry consists of a name values.
+A unit is initialized in its init field with an array of config entries. An entry consists of a name values.
 
-* Example of entries: `[["gear", "CO"], ["faction", "RU"], ["languages", ["en", 20]]]`
+* Example of entries: `[this, ["gear", "CO"], ["faction", "RU"], ["languages", ["en", 20]]] call hull3_unit_fnc_init;`
 
 ###Config Entries
 
