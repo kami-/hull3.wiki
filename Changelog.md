@@ -1,3 +1,12 @@
+###[v0.4.0](https://github.com/kami-/hull3/releases/tag/v0.4.0)
+* *[Feature]* - Uniform templates.
+* *[Feature]* - ACRE2.
+* *[Feature]* - ACE3.
+* *[Enhancement]* - Extra fields in gear templates for easier control.
+* *[Enhancement]* - Better unit initialization.
+
+---
+
 ###[v0.3.1](https://github.com/kami-/hull3/releases/tag/v0.3.1)
 * *[Enhancement]* - No confirmation and countdown for safety timer in SP.
 * *[Fix]* - Playable units are ignored by GC.
