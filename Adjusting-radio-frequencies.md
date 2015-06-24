@@ -1,5 +1,3 @@
-## Introduction
-
 For some missions you might want to have different sides sharing the same radio channels, there are multiple ways of doing this but if don't want to adjust the side of group then you can manually change the ACRE steppings so they can share the same frequencies.
 
 ## Hull.h
