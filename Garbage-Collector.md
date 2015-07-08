@@ -6,18 +6,17 @@ The GC is used for cleaning up dead bodies, wrecks and groups during a mission, 
 
 First and foremost it's very important that you have a good reason for doing this as disabling the GC will have a negative performance impact. If you just want to disable it on set objects, read down to the next section. The default GC settings are below and are found in [hull.h](https://github.com/kami-/hull3/blob/master/hull3/hull3.h#L207-L218).
 ``` c++
-class GarbageCollector {
-  isEnabled = 1;
-  canRemoveCorpses = 1;
-  canRemoveWrecks = 1;
-  canRemoveGroups = 1;
-  corpseLimit = 60;
-  corpseMaxTime = 600;
-  wreckLimit = 10;
-  wreckMaxTime = 600;
-  groupMaxTime = 360;
-  maxTimeModifier = 0.75;
-};
+    class GarbageCollector {
+        isEnabled = 1;
+        canRemoveCorpses = 1;
+        canRemoveWrecks = 1;
+        canRemoveGroups = 1;
+        corpseLimit = 40;
+        corpseMaxTime = 600;
+        wreckLimit = 10;
+        wreckMaxTime = 600;
+        groupMaxTime = 360;
+        maxTimeModifier = 0.7;
 ```
 
 You'll need to manually call this to your mission's ``` hull3\hull.h ``` files.
