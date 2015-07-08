@@ -1,5 +1,5 @@
 Faction mapping lets you assign a default gear template to a faction. This lets you to ommit the gear template argument from the unit's initialization, which will use the gear template definded by the faction mapping.
-The default faction mapping can be found at [factions.h](https://github.com/kami-/hull3/blob/master/hull3/gear/factions.h).
+The default faction mapping can be found at [factions.h](https://github.com/kami-/hull3/blob/master/hull3/factions.h).
 
 To add or change a faction mapping you have to edit the field `faction[]` of the `Hull3 >> Gear` class hierarchy in file `hull3\hull3.h`.
 
