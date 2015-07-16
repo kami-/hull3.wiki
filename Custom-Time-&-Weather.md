@@ -21,4 +21,14 @@ class MissionParams {
 ```
 
 ## Description.ext
-If you've set specific weather values you will also want to make sure that the ```description.ext``` selects these by default. You can see the default values [here](https://github.com/kami-/hull3/blob/master/hull3.Altis/description.ext).
+If you've set specific weather values you will also want to make sure that the ```description.ext``` selects these by default. You can see the default file [here](https://github.com/kami-/hull3/blob/master/hull3.Altis/description.ext). In the following example we've set ```default``` to 0 which means Dawn is the default parameter that is selected.
+
+```c++
+    class Hull3_TimeOfDay {
+        title = "Time of Day";
+        values[] = {0,1,2,3,4,5,6,7};
+        texts[] = {"Dawn", "Early Morning", "Morning", "Noon", "Afternoon", "Evening", "Dusk", "Night"};
+        default = 0;
+        code = "hull3_mission_timeOfDay = %1";
+    };
+```
