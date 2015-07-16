@@ -4,7 +4,6 @@ For some missions you might want to set a very specific time or weather setting,
 
 In the ```hull3\hull.h``` file simple add the following code and modify it to the values required. Defaults can be found [here](https://github.com/kami-/hull3/blob/b951cfaea38be0c624eb7ead6035da8593c242ff/hull3/mission_params.h).
 
-BLUFOR and OPFOR sharing same frequencies:
 ```c++
 class MissionParams {
     // Date YYYY-MM-DD
