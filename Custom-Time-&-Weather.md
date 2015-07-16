@@ -2,7 +2,7 @@ For some missions you might want to set a very specific time or weather setting,
 
 ## Hull.h
 
-In the ```hull3\hull.h``` file simple add the following code and modify it so both sides share the same steps. Defaults can be found [here](https://github.com/kami-/hull3/blob/b951cfaea38be0c624eb7ead6035da8593c242ff/hull3/mission_params.h).
+In the ```hull3\hull.h``` file simple add the following code and modify it to the values required. Defaults can be found [here](https://github.com/kami-/hull3/blob/b951cfaea38be0c624eb7ead6035da8593c242ff/hull3/mission_params.h).
 
 BLUFOR and OPFOR sharing same frequencies:
 ```c++
@@ -47,3 +47,6 @@ class MissionParams {
     };
 };
 ```
+
+## Description.ext
+If you've set specific weather values you will also want to make sure that the ```description.ext``` selects these by default. You can see the default values [here](https://github.com/kami-/hull3/blob/master/hull3.Altis/description.ext).
