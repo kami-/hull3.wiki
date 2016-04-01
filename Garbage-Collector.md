@@ -17,6 +17,7 @@ First and foremost it's very important that you have a good reason for doing thi
         wreckMaxTime = 600;
         groupMaxTime = 360;
         maxTimeModifier = 0.7;
+    };
 ```
 
 You'll need to manually call this to your mission's ``` hull3\hull.h ``` files.
