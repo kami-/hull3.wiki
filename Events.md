@@ -66,6 +66,13 @@ Called when gear was assigned (doesn't include radios for players, only AI) to a
 Called when radios are assigned to a player.
 
 
+####`acre_channels_set`
+* **Arguments:** `_unit` - The _unit object that had its radio channels set
+* **Locality:** client
+
+Called when radio channels are set for the player's radios.
+
+
 ####`mission_safetytimer_ended`
 * **Arguments:** None
 * **Locality:** server, client
