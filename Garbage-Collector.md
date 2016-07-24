@@ -24,6 +24,8 @@ You'll need to manually call this to your mission's ``` hull3\hull.h ``` files.
 
 ### Disabling GC on a specific object
 
+**This is now automated and the below process is legacy, all destoryed/damaged objects on mission start are excluded from the GC**
+
 There may be certain situations where you don't want an object to be cleaned up by the GC for gameplay purposes, to ensure that it's not removed use the following code **on the server**:
 
 ``` sqf
