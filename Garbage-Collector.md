@@ -16,7 +16,7 @@ First and foremost it's very important that you have a good reason for doing thi
         wreckLimit = 10;
         wreckMaxTime = 600;
         groupMaxTime = 360;
-        maxTimeModifier = 0.7;
+        checkDelay = 60;
     };
 ```
 
