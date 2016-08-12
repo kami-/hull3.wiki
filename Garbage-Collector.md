@@ -29,5 +29,5 @@ Any object which is created in a dead/damaged state at **mission start** will be
 There may be certain situations where you want an object to be destroyed or damaged mid-mission, to ensure that it's not removed use the following code **on the server**:
 
 ``` sqf
-_object setVariable ["hull_gc_canRemove", false] 
+if (isServer) then {_object setVariable ["hull_gc_canRemove", false]};
 ```
