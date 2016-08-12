@@ -4,7 +4,7 @@ The GC is used for cleaning up dead bodies, wrecks and groups during a mission, 
 
 ### GC Settings
 
-First and foremost it's very important that you have a good reason for doing this as disabling the GC will have a negative performance impact. If you just want to disable it on set objects, read down to the next section. The default GC settings are below and are found in [hull.h](https://github.com/kami-/hull3/blob/master/hull3/hull3.h#L256-L267).
+First and foremost it's very important that you have a good reason for doing this as disabling the GC will have a negative performance impact. If you just want to disable it on set objects, read down to the next section. The default GC settings are below and are found in [hull.h](https://github.com/kami-/hull3/blob/master/hull3/hull3.h#L303-L314).
 ``` c++
     class GarbageCollector {
         isEnabled = 1;
