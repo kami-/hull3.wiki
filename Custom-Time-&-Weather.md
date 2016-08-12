@@ -1,4 +1,4 @@
-For some missions you might want to set a very specific time or weather setting, you can override the default Hull3 settings with the following method.
+For some missions you might want to set a very specific time or weather setting, you can override the default Hull3 settings with the following method. The below example outlines how to change the time but the same method can be used to adjust the weather.
 
 ## Hull.h
 
