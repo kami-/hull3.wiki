@@ -26,7 +26,7 @@ You'll need to manually call this to your mission's ``` hull3\hull.h ``` files.
 
 Any object which is created in a dead/damaged state at **mission start** will be automatically excluded from the clean up array.
 
-There may be certain situations where you want an object to be destroyed or damaged mid-mission, to ensure that it's not removed use the following code **on the server**:
+There may be certain situations where you want an object (`_object` being the name of vehicle) to be destroyed or damaged mid-mission, to ensure that it's not removed use the following code **on the server**:
 
 ``` sqf
 if (isServer) then {_object setVariable ["hull_gc_canRemove", false]};
