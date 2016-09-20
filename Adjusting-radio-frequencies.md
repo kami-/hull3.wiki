@@ -2,7 +2,7 @@ For some missions you might want to have different sides sharing the same radio 
 
 ## Hull.h
 
-In the ```hull3\hull.h``` file simple add the following code and modify it so both sides share the same steps. Defaults can be found [here](https://github.com/kami-/hull3/blob/master/hull3/hull3.h#L287-L293).
+In the ```hull3\hull.h``` file simple add the following code and modify it so both sides share the same steps. Defaults can be found [here](https://github.com/kami-/hull3/blob/master/hull3/hull3.h#L288-L294).
 
 BLUFOR and OPFOR sharing same frequencies:
 ```c++
