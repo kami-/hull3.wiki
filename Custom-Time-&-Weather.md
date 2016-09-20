@@ -2,7 +2,7 @@ For some missions you might want to set a very specific time or weather setting,
 
 ## Hull.h
 
-In the ```hull3\hull.h``` file simple add the following code and modify it to the values required. Defaults can be found [here](https://github.com/kami-/hull3/blob/b951cfaea38be0c624eb7ead6035da8593c242ff/hull3/mission_params.h). In the following example we've changed ```Dawn``` to be 3:30am rather than the default 4:50am.
+In the ```hull3\hull.h``` file simply add the following code and modify it to the values required. Defaults can be found [here](https://github.com/kami-/hull3/blob/b951cfaea38be0c624eb7ead6035da8593c242ff/hull3/mission_params.h). In the following example we've changed ```Dawn``` to be 3:30am rather than the default 4:50am.
 
 ```c++
 class MissionParams {
