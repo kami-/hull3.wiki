@@ -1,11 +1,11 @@
-##Group Markers
-##Custom Markers
+## Group Markers
+## Custom Markers
 
 
-###`hull3_marker_fnc_addCustomMarker`
+### `hull3_marker_fnc_addCustomMarker`
 Creates a marker with given configuration, that will "follow" the object with given delay.
 
-######Arguments
+###### Arguments
 Name | Type | Required | Default value | Description
 :----|:-----|:--------:|:-------------:|:-------------
 `_object` | Object | Yes |  | The object that the marker will follow (unit, vehicle, trigger).
@@ -18,50 +18,50 @@ Name | Type | Required | Default value | Description
 
 Note that, optional here means, that you can only ommit the arguments after last argument you specified. For example if you cannot call the function like this `[_unit, 2, "ColorGreen"] call hull3_marker_fnc_addCustomMarker`. You have to specify every argument before the color.
 
-######Return
+###### Return
 Name | Type | Description
 :----|:-----|:-------------
 `markerId` | Integer | The id of the marker. This can be used to de/activate, delete the marker.
 
-######Examples
+###### Examples
 ---
 
-###`hull3_marker_fnc_deactivateCustomMarker`
+### `hull3_marker_fnc_deactivateCustomMarker`
 Deactivates the marker, meaning that the position of the marker won't be updated.
 
-######Arguments
+###### Arguments
 Name | Type | Required | Default value | Description
 :----|:-----|:--------:|:-------------:|:-------------
 `_markerId` | Integer | Yes |  | The id returned when the marker was created.
 
-######Return
+###### Return
 
-######Examples
+###### Examples
 ---
 
-###`hull3_marker_fnc_activateCustomMarker`
+### `hull3_marker_fnc_activateCustomMarker`
 
 Activates the marker, meaning that the position of the marker will be updated again.
 
-######Arguments
+###### Arguments
 Name | Type | Required | Default value | Description
 :----|:-----|:--------:|:-------------:|:-------------
 `_markerId` | Integer | Yes |  | The id returned when the marker was created.
 
-######Return
+###### Return
 
-######Examples
+###### Examples
 ---
 
-###`hull3_marker_fnc_deleteCustomMarker`
+### `hull3_marker_fnc_deleteCustomMarker`
 
 Deletes the marker. It cannot be activated after it has been deleted.
 
-######Arguments
+###### Arguments
 Name | Type | Required | Default value | Description
 :----|:-----|:--------:|:-------------:|:-------------
 `_markerId` | Integer | Yes |  | The id returned when the marker was created.
 
-######Return
+###### Return
 
-######Examples
+###### Examples
