@@ -16,3 +16,7 @@ BLUFOR and OPFOR sharing same frequencies:
         };
     };
 ```
+
+## Additional considerations
+
+By default in Hull, different sides speak different languages, make sure to adjust spoken languages to match sides sharing the same radio channels
