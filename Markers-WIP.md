@@ -24,6 +24,7 @@ Name | Type | Description
 `markerId` | Integer | The id of the marker. This can be used to de/activate, delete the marker.
 
 ###### Examples
+###### `myCustomMarker = [_unit, 4, "ICON", "mil_objective", "ColorRed"] call hull3_marker_fnc_addCustomMarker`
 ---
 
 ### `hull3_marker_fnc_deactivateCustomMarker`
@@ -37,6 +38,7 @@ Name | Type | Required | Default value | Description
 ###### Return
 
 ###### Examples
+###### `myCustomMarker call hull3_marker_fnc_deactivateCustomMarker`
 ---
 
 ### `hull3_marker_fnc_activateCustomMarker`
@@ -51,6 +53,7 @@ Name | Type | Required | Default value | Description
 ###### Return
 
 ###### Examples
+###### `myCustomMarker call hull3_marker_fnc_activateCustomMarker`
 ---
 
 ### `hull3_marker_fnc_deleteCustomMarker`
@@ -65,3 +68,4 @@ Name | Type | Required | Default value | Description
 ###### Return
 
 ###### Examples
+###### `myCustomMarker call hull3_marker_fnc_deleteCustomMarker`
